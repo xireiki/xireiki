@@ -14,4 +14,11 @@
 
 <img height="180" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs?username=xireiki&layout=compact&count_private=true&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0969DA&text_color=24292F&border_color=DDE7F0" alt="xireiki's Most Used Language" />
 
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xireiki/xireiki/output/github-contribution-grid-snake-dark.svg" />
+  <img width="98%" src="https://raw.githubusercontent.com/xireiki/xireiki/output/github-contribution-grid-snake.svg" alt="contribution grid snake" />
+</picture>
+
 </div>
