@@ -22,3 +22,18 @@
 </picture>
 
 </div>
+
+<details>
+<summary>🔑 GPG Public Key</summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://keys.openpgp.org/vks/v1/by-fingerprint/CA6F5110260A2B37C3EB9C65338847D6D4430379"><img src="https://img.shields.io/badge/GPG-CA6F%205110%20260A%202B37%20C3EB%209C65%203388%2047D6%20D443%200379-0969DA?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="GPG fingerprint" /></a>
+</p>
+
+```bash
+curl -sL https://github.com/xireiki.gpg | gpg --import
+```
+
+</details>
